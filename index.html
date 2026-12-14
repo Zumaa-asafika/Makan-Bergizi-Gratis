@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistem Informasi Program Makan Bergizi Gratis</title>
+<meta name="description" content="Pemantauan distribusi makan bergizi gratis: dapur SPPG, sekolah penerima, menu, bahan baku, dan data alergi siswa.">
+<link rel="icon" href="assets/mbg_logo.png">
+<!-- Naikkan angka ?v= (mis. v=3) pada CSS dan JS di bawah setiap kali file diubah, agar browser memuat versi terbaru. -->
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="i-kitchen" viewBox="0 0 24 24"><path d="M7 14a4 4 0 1 1 1.5-7.7A4 4 0 0 1 16 6a4 4 0 0 1 1 8"/><path d="M7 14v6h10v-6M7 17h10"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M7 3v8a2 2 0 0 0 2 2v8M5 3v6M9 3v6M17 21V3c-2 1-3.500 4-3.500 8H17"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 15-14 0 9-5 14-13 14"/><path d="M5 19c2-4 5-7 9-9"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.500 6.500h11v10h-11zM13.500 10h4l3 3v3.500h-7"/><circle cx="7" cy="18" r="1.800"/><circle cx="17" cy="18" r="1.800"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24"><path d="M2.500 9.500 12 4l9.500 5.500M5 10v9.500M19 10v9.500M3 19.500h18M9.500 19.500V14h5v5.500"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-3.600 2.900-6 6.500-6s6.500 2.400 6.500 6M16 4.700a3.500 3.500 0 0 1 0 6.600M18 14.300c2 .7 3.500 2.600 3.500 5.700"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.500 21.500 20h-19z"/><path d="M12 10v4.500M12 17.200v.1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m20 20-4.800-4.800"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.500 10.500 12 15l4.500-4.500M4.500 19.500h15"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8.500 16v-4M13 16V8M17.500 16v-6"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 4v5h-5"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.500V19l-4 1.500v-8z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3.500 13.500 6.500 5h11l3 8.500V19h-17z"/><path d="M3.500 13.500H9a3 3 0 0 0 6 0h5.500"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19.500 8.500a2.100 2.100 0 0 0-3-3L5 17z"/><path d="m14.500 7.500 3 3"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9.500 7V4.500h5V7M6.500 7l.8 12.500h9.400L17.500 7M10 11v5.500M14 11v5.500"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-sort" viewBox="0 0 24 24"><path d="M8 5v14M4.500 8.500 8 5l3.500 3.500M16 19V5M12.500 15.500 16 19l3.500-3.500"/></symbol>
+</g></svg>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a href="#beranda" class="brand">
+      <img src="assets/mbg_logo.png" alt="Badan Gizi Nasional" class="logo">
+      <span class="brand-text">
+        <strong>Sistem Informasi Program Makan Bergizi Gratis</strong>
+        <small>Badan Gizi Nasional &middot; Wilayah Kota Surabaya</small>
+      </span>
+    </a>
+    <div class="header-date"><svg class="ic"><use href="#i-cal"/></svg><span id="today"></span></div>
+  </div>
+  <nav class="mainnav" aria-label="Menu utama">
+    <div class="wrap"><ul id="tabs"></ul></div>
+  </nav>
+</header>
+
+<div class="wrap crumbs" id="crumbs"></div>
+
+<main class="wrap" id="view"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Badan Gizi Nasional. Seluruh hak cipta dilindungi.</p>
+    <p>Sistem Informasi Program Makan Bergizi Gratis &middot; Wilayah Kota Surabaya</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js?v=2"></script>
+<script src="js/app.js?v=2"></script>
+<script src="js/forms.js?v=2"></script>
+<script src="js/enhance.js?v=2"></script>
+</body>
+</html>
